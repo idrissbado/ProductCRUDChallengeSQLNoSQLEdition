@@ -1,0 +1,17 @@
+{
+  "name": "product-crud-challenge-sql-nosql-edition",
+  "version": "1.0.0",
+  "description": "CRUD operations for Product using both MongoDB (Mongoose) and MySQL (mysql2) in Node.js. Author: Idriss Bado.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Idriss Bado",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "mysql2": "^3.9.7",
+    "dotenv": "^16.4.5"
+  }
+}
